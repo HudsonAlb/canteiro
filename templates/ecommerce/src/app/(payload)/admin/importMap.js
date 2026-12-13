@@ -25,9 +25,13 @@ import { HorizontalRuleFeatureClient as HorizontalRuleFeatureClient_e70f5e05f09f
 import { BeforeDashboard as BeforeDashboard_1a7510af427896d367a49dbf838d2de6 } from '@/components/BeforeDashboard'
 import { BeforeLogin as BeforeLogin_8a7ab0eb7ab5c511aba12e68480bfe5e } from '@/components/BeforeLogin'
 import { CollectionCards as CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
+import { Icon as Icon_a0bd5f2fa532ef2166f77171a2b9828a } from '@/components/Logo/Logo'
+import { Logo as Logo_a0bd5f2fa532ef2166f77171a2b9828a } from '@/components/Logo/Logo'
 
 /** @type import('payload').ImportMap */
 export const importMap = {
+  '@/components/Logo/Logo#Icon': Icon_a0bd5f2fa532ef2166f77171a2b9828a,
+  '@/components/Logo/Logo#Logo': Logo_a0bd5f2fa532ef2166f77171a2b9828a,
   '@payloadcms/richtext-lexical/rsc#RscEntryLexicalCell':
     RscEntryLexicalCell_44fe37237e0ebf4470c9990d8cb7b07e,
   '@payloadcms/richtext-lexical/rsc#RscEntryLexicalField':

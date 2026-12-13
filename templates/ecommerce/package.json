@@ -1,7 +1,8 @@
 {
-  "name": "ecommerce",
+  "name": "canteiro",
   "version": "1.0.0",
-  "description": "Ecommerce template for Payload",
+  "private": true,
+  "description": "Canteiro, built on the Payload ecommerce template",
   "license": "MIT",
   "type": "module",
   "scripts": {

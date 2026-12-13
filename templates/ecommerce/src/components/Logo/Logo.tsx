@@ -1,12 +1,14 @@
+import { LogoIcon } from '@/components/icons/logo'
 import React from 'react'
 
-export const Logo = () => {
-  return (
-    /* eslint-disable @next/next/no-img-element */
-    <img
-      alt="Payload Logo"
-      className="max-w-37.5 invert dark:invert-0"
-      src="https://raw.githubusercontent.com/payloadcms/payload/3.x/packages/payload/src/admin/assets/images/payload-logo-light.svg"
-    />
-  )
-}
+// Used by the admin panel, where the app's Tailwind classes are not loaded.
+const color = 'var(--theme-elevation-1000)'
+
+export const Icon = () => <LogoIcon height={22} style={{ color }} width={19} />
+
+export const Logo = () => (
+  <div style={{ alignItems: 'center', color, display: 'flex', gap: 16 }}>
+    <LogoIcon height={48} style={{ color }} width={41} />
+    <span style={{ fontSize: 36, fontWeight: 700 }}>Canteiro</span>
+  </div>
+)

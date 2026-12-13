@@ -46,7 +46,7 @@ export const homePageData: (args: ProductArgs) => RequiredDataFromCollectionSlug
                   format: 0,
                   mode: 'normal',
                   style: '',
-                  text: 'Payload Ecommerce Template',
+                  text: 'Canteiro',
                   version: 1,
                 },
               ],
@@ -108,7 +108,7 @@ export const homePageData: (args: ProductArgs) => RequiredDataFromCollectionSlug
                   fields: {
                     linkType: 'custom',
                     newTab: true,
-                    url: 'https://github.com/payloadcms/payload/tree/3.x/templates/ecommerce',
+                    url: 'https://github.com/HudsonAlb/canteiro',
                   },
                   format: '',
                   indent: 0,
@@ -612,7 +612,7 @@ export const homePageData: (args: ProductArgs) => RequiredDataFromCollectionSlug
       description: 'An open-source ecommerce site built with Payload and Next.js.',
       // @ts-ignore
       image: metaImage,
-      title: 'Payload Ecommerce Template',
+      title: 'Canteiro',
     },
     title: 'Home',
   }
