@@ -108,7 +108,7 @@ export const homePageData: (args: ProductArgs) => RequiredDataFromCollectionSlug
                   fields: {
                     linkType: 'custom',
                     newTab: true,
-                    url: 'https://github.com/HudsonAlb/canteiro',
+                    url: 'https://github.com/payloadcms/payload',
                   },
                   format: '',
                   indent: 0,
