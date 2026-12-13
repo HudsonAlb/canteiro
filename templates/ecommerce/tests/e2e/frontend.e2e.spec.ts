@@ -14,10 +14,10 @@ test.describe('Frontend', () => {
   const userEmail = 'user@test.com'
   const userPassword = 'user'
   const testPaymentDetails = {
-    cardNumber: '5454 5454 5454 5454',
+    cardNumber: process.env.E2E_CARD_NUMBER || '',
     expiryDate: '0330',
     cvc: '737',
-    postcode: 'WS11 1DB',
+    postcode: '12345',
   }
   test.beforeAll(async ({ browser, request }, testInfo) => {
     const context = await browser.newContext()

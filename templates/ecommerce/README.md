@@ -25,6 +25,8 @@ pnpm test:int
 pnpm test:e2e
 ```
 
+The checkout tests read the card from `E2E_CARD_NUMBER`. Use a test card from the Stripe docs, never a real one.
+
 ## Privacy
 
 - Real secrets go only in `.env`, which git ignores. `.env.example` has placeholders.
